@@ -1,0 +1,14 @@
+{
+  "name": "path-foundry",
+  "displayName": "Path-Foundry",
+  "version": "0.1.0",
+  "description": "Timed interview practice in chat: Claude asks a real interview question, you answer as if the clock is running, and you get specific feedback on structure, filler words and confidence.",
+  "author": {
+    "name": "Elevare Digital LLC",
+    "email": "support@path-foundry.com",
+    "url": "https://path-foundry.com"
+  },
+  "homepage": "https://path-foundry.com",
+  "license": "MIT",
+  "keywords": ["interview practice", "job interview", "career", "behavioral interview", "STAR method"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "codecityapp",
+  "displayName": "CodeCityApp",
+  "version": "0.1.0",
+  "description": "Beginner coding practice in chat: Claude gives you a small challenge in the language you pick and coaches you hint by hint, without handing over the answer.",
+  "author": {
+    "name": "Elevare Digital LLC",
+    "email": "mike@codecityapp.com",
+    "url": "https://codecityapp.com"
+  },
+  "homepage": "https://codecityapp.com",
+  "license": "MIT",
+  "keywords": ["coding", "learn to code", "programming practice", "beginner", "python", "javascript"]
+}

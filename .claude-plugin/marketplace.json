@@ -1,0 +1,20 @@
+{
+  "name": "elevare-digital",
+  "description": "Skills-only Claude plugins from Elevare Digital LLC: CodeCityApp coding practice and Path-Foundry interview practice.",
+  "owner": {
+    "name": "Elevare Digital LLC",
+    "email": "mike@codecityapp.com"
+  },
+  "plugins": [
+    {
+      "name": "codecityapp",
+      "source": "./codecityapp",
+      "description": "Beginner coding practice with hint-by-hint coaching."
+    },
+    {
+      "name": "path-foundry",
+      "source": "./path-foundry",
+      "description": "Timed interview practice with feedback on structure, filler words and confidence."
+    }
+  ]
+}
