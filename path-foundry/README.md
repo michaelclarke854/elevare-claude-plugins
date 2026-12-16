@@ -24,4 +24,4 @@ Ask Claude something like "Help me practice for a product manager interview" or 
 
 ## About Path-Foundry
 
-Path-Foundry (https://path-foundry.com) is an AI career coach from Elevare Digital LLC with 90-second pressure interviews and on-camera feedback. Privacy policy: https://path-foundry.com/privacy. Contact: support@path-foundry.com.
+Path-Foundry (https://path-foundry.com) is an AI career coach from Elevare Digital LLC with 90-second pressure interviews and on-camera feedback. Privacy policy: https://path-foundry.com/privacy. Contact: mikeclarke@elevaredigital.io.

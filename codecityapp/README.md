@@ -25,4 +25,4 @@ Ask Claude something like "Give me a beginner Python challenge" or "I want to pr
 
 ## About CodeCityApp
 
-CodeCityApp (https://codecityapp.com) is a gamified coding platform from Elevare Digital LLC where each solved challenge raises a building in your city. Privacy policy: https://codecityapp.com/privacy. Contact: mike@codecityapp.com.
+CodeCityApp (https://codecityapp.com) is a gamified coding platform from Elevare Digital LLC where each solved challenge raises a building in your city. Privacy policy: https://codecityapp.com/privacy. Contact: mikeclarke@elevaredigital.io.
