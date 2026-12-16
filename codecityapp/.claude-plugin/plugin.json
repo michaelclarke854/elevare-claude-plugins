@@ -10,5 +10,16 @@
   },
   "homepage": "https://codecityapp.com",
   "license": "MIT",
-  "keywords": ["coding", "learn to code", "programming practice", "beginner", "python", "javascript"]
+  "keywords": [
+    "coding",
+    "learn to code",
+    "programming practice",
+    "beginner",
+    "python",
+    "javascript"
+  ],
+  "repository": "https://github.com/michaelclarke854/elevare-claude-plugins/tree/main/codecityapp",
+  "privacyPolicyUrl": "https://codecityapp.com/privacy",
+  "supportUrl": "https://codecityapp.com/contact",
+  "termsOfServiceUrl": "https://codecityapp.com/terms"
 }

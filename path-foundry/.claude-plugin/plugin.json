@@ -10,5 +10,15 @@
   },
   "homepage": "https://path-foundry.com",
   "license": "MIT",
-  "keywords": ["interview practice", "job interview", "career", "behavioral interview", "STAR method"]
+  "keywords": [
+    "interview practice",
+    "job interview",
+    "career",
+    "behavioral interview",
+    "STAR method"
+  ],
+  "repository": "https://github.com/michaelclarke854/elevare-claude-plugins/tree/main/path-foundry",
+  "privacyPolicyUrl": "https://path-foundry.com/privacy",
+  "supportUrl": "https://path-foundry.com/contact",
+  "termsOfServiceUrl": "https://path-foundry.com/terms"
 }
