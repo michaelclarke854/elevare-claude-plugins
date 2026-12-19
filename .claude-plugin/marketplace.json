@@ -1,6 +1,6 @@
 {
   "name": "elevare-digital",
-  "description": "Skills-only Claude plugins from Elevare Digital LLC: CodeCityApp coding practice and Path-Foundry interview practice.",
+  "description": "Skills-only Claude plugins from Elevare Digital LLC: CodeCityApp coding practice, Path-Foundry interview practice and DaBarBible KJV Scripture reflection.",
   "owner": {
     "name": "Elevare Digital LLC",
     "email": "mikeclarke@elevaredigital.io"
@@ -15,6 +15,11 @@
       "name": "path-foundry",
       "source": "./path-foundry",
       "description": "Timed interview practice with feedback on structure, filler words and confidence."
+    },
+    {
+      "name": "dabarbible",
+      "source": "./dabarbible",
+      "description": "KJV Scripture reflection for life questions, with context and a daily practice."
     }
   ]
 }

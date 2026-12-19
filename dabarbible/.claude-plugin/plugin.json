@@ -1,0 +1,26 @@
+{
+  "name": "dabarbible",
+  "displayName": "DaBarBible",
+  "version": "0.1.0",
+  "description": "Bring a life question or a hard season to Scripture: Claude finds the King James passages that speak to it, explains their context, and offers a short reflection, without claiming to be a pastor.",
+  "author": {
+    "name": "Elevare Digital LLC",
+    "email": "mikeclarke@elevaredigital.io",
+    "url": "https://dabarbible.com"
+  },
+  "homepage": "https://dabarbible.com/?utm_source=claude_plugin&utm_medium=directory_listing",
+  "license": "MIT",
+  "keywords": [
+    "bible",
+    "kjv",
+    "scripture",
+    "devotional",
+    "bible study",
+    "christian",
+    "prayer"
+  ],
+  "repository": "https://github.com/michaelclarke854/elevare-claude-plugins/tree/main/dabarbible",
+  "privacyPolicyUrl": "https://dabarbible.com/privacy",
+  "supportUrl": "https://dabarbible.com/support",
+  "termsOfServiceUrl": "https://dabarbible.com/terms"
+}
